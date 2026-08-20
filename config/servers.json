@@ -58,7 +58,7 @@
     },
     {
       "name": "woodstyl's server",
-      "address": "https://woodstyl.github.io/config/servers.json"
+      "address": "192.168.1.22:6969"
     }
   ],
   "cache": "https://servers.sidestore.io/servers.json.hash"
